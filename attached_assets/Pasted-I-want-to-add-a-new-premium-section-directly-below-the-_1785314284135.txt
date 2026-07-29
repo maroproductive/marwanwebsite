@@ -1,0 +1,119 @@
+I want to add a new premium section directly below the Hero section and above the Pricing section.
+
+========================================
+NEW SECTION
+========================================
+
+Title:
+
+Who is KareeMarketing?
+
+This should NOT be a normal text section.
+
+It should be a modern accordion (expand/collapse).
+
+Initially it only shows:
+
+▼ Who is KareeMarketing?
+
+When the visitor clicks it, the accordion expands smoothly with a premium animation.
+
+Use Framer Motion for the expand/collapse animation.
+
+Keep the same black theme, glassmorphism style, rounded corners, blur effects and cyan accent colors used throughout the website.
+
+========================================
+EXPANDED CONTENT
+========================================
+
+Inside the expanded box display:
+
+KareeMarketing helps businesses grow through professional digital marketing services focused on increasing visibility, generating leads, and improving online presence.
+
+Create two modern cards inside the accordion.
+
+----------------------------------------
+
+📱 Social Media Management
+
+Manage your business professionally across social media platforms with consistent branding, engaging content, audience growth, and strategic planning that strengthens your online presence.
+
+----------------------------------------
+
+📈 Ads Management
+
+Create and manage high-performing advertising campaigns across Meta platforms to generate more leads, increase sales, and maximize return on your advertising budget.
+
+----------------------------------------
+
+At the bottom of the accordion add:
+
+Need marketing together with your new website?
+
+Create two modern buttons.
+
+Button 1
+
+WhatsApp KareeMarketing
+
+Link:
+
+https://wa.me/96171816046
+
+Button 2
+
+Instagram
+
+Link:
+
+https://www.instagram.com/karimarketing1?igsh=MW5ocno5aWdsejQ5eQ==
+
+Open Instagram in a new tab.
+
+Use WhatsApp and Instagram icons.
+
+========================================
+DESIGN
+========================================
+
+- Same premium black theme
+- Glassmorphism container
+- Cyan highlights
+- Smooth accordion animation
+- Rounded corners
+- Soft shadows
+- Hover animations
+- Mobile responsive
+- Match the style of the rest of the website perfectly
+
+========================================
+PLACEMENT
+========================================
+
+Website order should now be:
+
+1. Header
+
+2. Hero
+
+3. Who is KareeMarketing? (New Accordion Section)
+
+4. Pricing
+
+5. Additional Services
+
+6. My Process
+
+7. Portfolio
+
+8. Why Choose Me
+
+9. Testimonials
+
+10. FAQ
+
+11. Contact
+
+12. Footer
+
+Do not modify any other section. Keep the current design, spacing, typography, animations, and responsiveness exactly the same.

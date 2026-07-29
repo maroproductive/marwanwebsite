@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: #070707;
+  color: #F5F7F6;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: rgba(0,229,208,0.3); color: white; }
+
+/* ── Scroll-reveal (replaces framer-motion whileInView) ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.in-view {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── Hero fade-in (first paint — no JS needed) ── */
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.animate-hero-text   { animation: fade-in-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.animate-hero-device { animation: fade-in    0.8s 0.2s ease both; }
+
+/* ── Accordion (replaces AnimatePresence) ── */
+.accordion-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+}
+.accordion-body.open { grid-template-rows: 1fr; }
+.accordion-body > div { overflow: hidden; }
+
+/* ── Chevron rotate ── */
+.chevron { transition: transform 0.3s ease; }
+.chevron.open { transform: rotate(180deg); }
+
+/* ── Glow button ── */
+.hover\:shadow-glow:hover {
+  box-shadow: 0 0 32px 4px rgba(0,229,208,0.4);
+}
+
+/* ── Glass card hover (replaces motion whileHover) ── */
+.glass-card {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+@media (hover: hover) {
+  .glass-card:hover {
+    transform: translateY(-5px);
+  }
+}
+
+/* Respect reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .animate-hero-text,
+  .animate-hero-device,
+  .accordion-body,
+  .chevron,
+  .glass-card {
+    transition: none !important;
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .accordion-body { grid-template-rows: 1fr; }
+}

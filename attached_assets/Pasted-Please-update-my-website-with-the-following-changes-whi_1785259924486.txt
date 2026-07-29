@@ -1,0 +1,190 @@
+Please update my website with the following changes while keeping the current premium design, animations, responsiveness, and performance exactly the same.
+
+========================================
+HEADER
+========================================
+
+Change the logo from:
+
+MARWAN WEB DEV
+
+to:
+
+MARWAN WEB DEV × KareeMarketing
+
+Requirements:
+- Keep "MARWAN WEB DEV" as the main brand.
+- Add "× KareeMarketing" next to it.
+- Make KareeMarketing slightly smaller.
+- Color KareeMarketing using the accent cyan color.
+- Keep both on the same line.
+- Maintain perfect alignment on desktop and mobile.
+
+========================================
+REMOVE
+========================================
+
+Completely remove these elements from the website:
+
+1. The text:
+"Now booking projects in Tripoli & remote"
+
+2. The footer text:
+"Made with ❤️ in Lebanon"
+
+3. The entire Services section including:
+- WHAT I BUILD
+- Services
+- Professional websites built to help your business grow.
+- Every service card inside that section.
+
+After removing it, adjust the spacing so the Hero section transitions directly into the Pricing section with no empty space.
+
+========================================
+PRICING SECTION
+========================================
+
+Keep only these pricing cards:
+
+Landing Page
+$350
+
+Small Business Website
+$500
+
+Restaurant Website + Menu
+$500
+
+Salon / Clinic Website
+$500
+
+Gym Website
+$500
+
+Real Estate Website
+$1000
+
+E-Commerce Store
+$1000
+
+Booking System
+$1000
+
+Keep the same premium card design, hover effects, icons, and animations.
+
+========================================
+ADDITIONAL SERVICES
+========================================
+
+Keep this section and display:
+
+Domain & Hosting Setup — $50
+
+Google Maps Integration — $50
+
+Google Business Setup — $50
+
+Basic SEO — $100
+
+Logo Redesign — $100
+
+Extra Page — $50
+
+Arabic / English Language — $100
+
+Website Maintenance — Starting at $25/month
+
+Website Speed Optimization
+
+Analytics Setup
+
+Professional Business Email
+
+Keep the glassmorphism design.
+
+========================================
+NAVIGATION
+========================================
+
+The navigation should now contain only:
+
+Home
+
+Pricing
+
+Process
+
+Portfolio
+
+FAQ
+
+Contact
+
+Get a Quote
+
+Remove any Services navigation item.
+
+========================================
+FOOTER
+========================================
+
+Footer should contain only:
+
+MARWAN WEB DEV × KareeMarketing
+
+Quick Links
+
+Pricing
+
+Portfolio
+
+Contact
+
+© 2026 Marwan Web Dev. All Rights Reserved.
+
+Do NOT include:
+
+- Made with ❤️ in Lebanon
+- Any extra promotional text
+
+========================================
+FINAL WEBSITE ORDER
+========================================
+
+1. Header
+
+2. Hero
+
+3. Pricing
+
+4. Additional Services
+
+5. My Process
+
+6. Portfolio
+
+7. Why Choose Me
+
+8. Testimonials
+
+9. FAQ
+
+10. Contact
+
+11. Footer
+
+========================================
+IMPORTANT
+========================================
+
+Do not redesign the website.
+
+Do not change the colors.
+
+Do not change the animations.
+
+Do not change the typography.
+
+Do not change the layout style.
+
+Only make the requested edits while preserving the premium black theme, smooth animations, glassmorphism effects, responsiveness, and overall user experience.
